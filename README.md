@@ -1,6 +1,6 @@
 ### Hi there, I am Akshay Pramod 👋
 
-<p style="text-align: justify"> I am a solutions engineer with four years of technical experience, I have honed my skills in a wide range of technologies and tools to build robust and scalable software systems. My expertise spans the entire software development lifecycle, from designing and developing applications to deploying and maintaining them in production.
+<p style="text-align: justify"> I am a solutions engineer with over 5 years of technical experience, I have honed my skills in a wide range of technologies and tools to build robust and scalable software systems. My expertise spans the entire software development lifecycle, from designing and developing applications to deploying and maintaining them in production.
 
 In terms of full stack engineering, I have worked with a variety of frontend, backend, and cloud-based technologies such as Angular, Node.js, NestJs, AWS and Google Cloud. I have also worked extensively with NoSQL databases, to design and develop data models that meet the requirements of complex systems.
 
