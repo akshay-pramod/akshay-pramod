@@ -1,33 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Tools I work with">
-<rect width="900" height="330" rx="16" fill="#0a121c" stroke="#22324a"/>
-<text x="48" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fa0b5" letter-spacing="1">TOOLS I WORK WITH</text>
-<text x="48" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#3fd0c6">Full-stack</text>
-<rect x="190" y="70" width="85" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="232.5" y="90" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Angular</text>
-<rect x="285" y="70" width="44" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="307.0" y="90" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Nx</text>
-<rect x="339" y="70" width="85" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="381.5" y="90" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Node.js</text>
-<rect x="434" y="70" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="472.5" y="90" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">NestJS</text>
-<text x="48" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#3fd0c6">Cloud and data</text>
-<rect x="190" y="122" width="52" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="216.0" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">AWS</text>
-<rect x="252" y="122" width="52" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="278.0" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">GCP</text>
-<rect x="314" y="122" width="110" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="369.0" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">OpenSearch</text>
-<rect x="434" y="122" width="159" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="513.5" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Redpanda Connect</text>
-<rect x="603" y="122" width="52" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="629.0" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">SQL</text>
-<rect x="665" y="122" width="69" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="699.5" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">NoSQL</text>
-<text x="48" y="194" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#3fd0c6">DevOps</text>
-<rect x="190" y="174" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="228.5" y="194" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Docker</text>
-<rect x="277" y="174" width="110" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="332.0" y="194" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Kubernetes</text>
-<rect x="397" y="174" width="101" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="447.5" y="194" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Terraform</text>
-<rect x="508" y="174" width="69" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="542.5" y="194" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">CI/CD</text>
-<text x="48" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#3fd0c6">AI</text>
-<rect x="190" y="226" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="228.5" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Claude</text>
-<rect x="277" y="226" width="142" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="348.0" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">GitHub Copilot</text>
-<rect x="429" y="226" width="142" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="500.0" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Amazon Bedrock</text>
-<rect x="581" y="226" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="619.5" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">OpenAI</text>
-<rect x="668" y="226" width="52" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="694.0" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">n8n</text>
-<text x="48" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#3fd0c6">Observability</text>
-<rect x="190" y="278" width="85" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="232.5" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Grafana</text>
-<rect x="285" y="278" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="323.5" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Kibana</text>
-<rect x="372" y="278" width="77" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="410.5" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Sentry</text>
-<rect x="459" y="278" width="85" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="501.5" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Vantage</text>
-<rect x="554" y="278" width="101" height="30" rx="15" fill="#111c2a" stroke="#22324a"/><text x="604.5" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#e8eef6">Coralogix</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Tools I work with. Full-stack: Angular, Nx, Node.js, NestJS. Cloud and data: AWS, GCP, OpenSearch, Redpanda Connect, SQL, NoSQL. DevOps: Docker, Kubernetes, Terraform, CI/CD. AI: Claude, GitHub Copilot, Amazon Bedrock, OpenAI, n8n. Observability: Grafana, Kibana, Sentry, Vantage, Coralogix.">
+<defs><radialGradient id="bg"><stop offset="0" stop-color="#7aa7ff" stop-opacity=".16"/><stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ga"><stop offset="0" stop-color="#3fd0c6" stop-opacity=".55"/><stop offset="1" stop-color="#3fd0c6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gb"><stop offset="0" stop-color="#7aa7ff" stop-opacity=".55"/><stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop offset="0" stop-color="#c58bff" stop-opacity=".55"/><stop offset="1" stop-color="#c58bff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="520" rx="22" fill="#0f1826"/><ellipse cx="450" cy="0" rx="420" ry="260" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="899" height="519" rx="22" fill="none" stroke="#1d2c42"/>
+<text x="40" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#8c9db3">THE TOOLS I BUILD WITH</text>
+<line x1="450" y1="105" x2="538" y2="105" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="450" y1="105" x2="450" y2="171" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="450" y1="105" x2="362" y2="105" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="450" y1="105" x2="450" y2="39" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="188" y2="311" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="100" y2="314" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="52" y2="258" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="92" y2="199" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="180" y2="196" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="228" y2="252" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="760" y1="255" x2="723" y2="315" stroke="#c58bff" stroke-opacity="0.45" />
+<line x1="760" y1="255" x2="680" y2="228" stroke="#c58bff" stroke-opacity="0.45" />
+<line x1="760" y1="255" x2="797" y2="195" stroke="#c58bff" stroke-opacity="0.45" />
+<line x1="760" y1="255" x2="840" y2="282" stroke="#c58bff" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="203" y2="434" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="251" y2="366" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="353" y2="379" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="368" y2="456" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="275" y2="490" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="552" y2="375" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="656" y2="369" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="696" y2="440" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="617" y2="491" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="529" y2="451" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="450" y1="105" x2="140" y2="255" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="140" y1="255" x2="760" y2="255" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="760" y1="255" x2="290" y2="425" stroke="#c58bff" stroke-opacity="0.45" />
+<line x1="290" y1="425" x2="610" y2="425" stroke="#3fd0c6" stroke-opacity="0.45" />
+<line x1="610" y1="425" x2="450" y2="105" stroke="#7aa7ff" stroke-opacity="0.45" />
+<line x1="797" y1="195" x2="188" y2="311" stroke="#c58bff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="680" y1="228" x2="188" y2="311" stroke="#c58bff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="552" y1="375" x2="680" y2="228" stroke="#7aa7ff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="696" y1="440" x2="450" y2="39" stroke="#7aa7ff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="353" y1="379" x2="188" y2="311" stroke="#3fd0c6" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="275" y1="490" x2="362" y2="105" stroke="#3fd0c6" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="52" y1="258" x2="656" y2="369" stroke="#3fd0c6" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="723" y1="315" x2="680" y2="228" stroke="#c58bff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<line x1="840" y1="282" x2="797" y2="195" stroke="#c58bff" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+<circle cx="450" cy="105" r="34" fill="url(#gb)"><animate attributeName="r" values="30;38;30" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="105" r="9" fill="#7aa7ff"/><circle cx="450" cy="105" r="15" fill="none" stroke="#7aa7ff" stroke-width="1.5"/>
+<text x="450" y="141" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e9eff8">Full-stack</text>
+<circle cx="140" cy="255" r="34" fill="url(#ga)"><animate attributeName="r" values="30;38;30" dur="4.6s" repeatCount="indefinite"/></circle><circle cx="140" cy="255" r="9" fill="#3fd0c6"/><circle cx="140" cy="255" r="15" fill="none" stroke="#3fd0c6" stroke-width="1.5"/>
+<text x="140" y="291" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e9eff8">Cloud and data</text>
+<circle cx="760" cy="255" r="34" fill="url(#gc)"><animate attributeName="r" values="30;38;30" dur="5.2s" repeatCount="indefinite"/></circle><circle cx="760" cy="255" r="9" fill="#c58bff"/><circle cx="760" cy="255" r="15" fill="none" stroke="#c58bff" stroke-width="1.5"/>
+<text x="760" y="291" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e9eff8">DevOps</text>
+<circle cx="290" cy="425" r="34" fill="url(#ga)"><animate attributeName="r" values="30;38;30" dur="5.8s" repeatCount="indefinite"/></circle><circle cx="290" cy="425" r="9" fill="#3fd0c6"/><circle cx="290" cy="425" r="15" fill="none" stroke="#3fd0c6" stroke-width="1.5"/>
+<text x="290" y="461" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e9eff8">AI</text>
+<circle cx="610" cy="425" r="34" fill="url(#gb)"><animate attributeName="r" values="30;38;30" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="610" cy="425" r="9" fill="#7aa7ff"/><circle cx="610" cy="425" r="15" fill="none" stroke="#7aa7ff" stroke-width="1.5"/>
+<text x="610" y="461" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e9eff8">Observability</text>
+<circle cx="538" cy="105" r="14" fill="url(#gb)"/><circle cx="538" cy="105" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-1s" repeatCount="indefinite"/></circle>
+<text x="538" y="126" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Angular</text>
+<circle cx="450" cy="171" r="14" fill="url(#gb)"/><circle cx="450" cy="171" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-2s" repeatCount="indefinite"/></circle>
+<text x="450" y="192" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Nx</text>
+<circle cx="362" cy="105" r="14" fill="url(#gb)"/><circle cx="362" cy="105" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+<text x="362" y="126" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Node.js</text>
+<circle cx="450" cy="39" r="14" fill="url(#gb)"/><circle cx="450" cy="39" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-4s" repeatCount="indefinite"/></circle>
+<text x="450" y="60" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">NestJS</text>
+<circle cx="188" cy="311" r="14" fill="url(#ga)"/><circle cx="188" cy="311" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-0s" repeatCount="indefinite"/></circle>
+<text x="188" y="332" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">AWS</text>
+<circle cx="100" cy="314" r="14" fill="url(#ga)"/><circle cx="100" cy="314" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-1s" repeatCount="indefinite"/></circle>
+<text x="100" y="335" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">GCP</text>
+<circle cx="52" cy="258" r="14" fill="url(#ga)"/><circle cx="52" cy="258" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-2s" repeatCount="indefinite"/></circle>
+<text x="52" y="279" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">OpenSearch</text>
+<circle cx="92" cy="199" r="14" fill="url(#ga)"/><circle cx="92" cy="199" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-3s" repeatCount="indefinite"/></circle>
+<text x="92" y="220" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Redpanda Connect</text>
+<circle cx="180" cy="196" r="14" fill="url(#ga)"/><circle cx="180" cy="196" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-4s" repeatCount="indefinite"/></circle>
+<text x="180" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">SQL</text>
+<circle cx="228" cy="252" r="14" fill="url(#ga)"/><circle cx="228" cy="252" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-0s" repeatCount="indefinite"/></circle>
+<text x="228" y="273" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">NoSQL</text>
+<circle cx="723" cy="315" r="14" fill="url(#gc)"/><circle cx="723" cy="315" r="5" fill="#c58bff"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-1s" repeatCount="indefinite"/></circle>
+<text x="723" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Docker</text>
+<circle cx="680" cy="228" r="14" fill="url(#gc)"/><circle cx="680" cy="228" r="5" fill="#c58bff"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-2s" repeatCount="indefinite"/></circle>
+<text x="680" y="249" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Kubernetes</text>
+<circle cx="797" cy="195" r="14" fill="url(#gc)"/><circle cx="797" cy="195" r="5" fill="#c58bff"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-3s" repeatCount="indefinite"/></circle>
+<text x="797" y="216" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Terraform</text>
+<circle cx="840" cy="282" r="14" fill="url(#gc)"/><circle cx="840" cy="282" r="5" fill="#c58bff"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-4s" repeatCount="indefinite"/></circle>
+<text x="840" y="303" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">CI/CD</text>
+<circle cx="203" cy="434" r="14" fill="url(#ga)"/><circle cx="203" cy="434" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-0s" repeatCount="indefinite"/></circle>
+<text x="203" y="455" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Claude</text>
+<circle cx="251" cy="366" r="14" fill="url(#ga)"/><circle cx="251" cy="366" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-1s" repeatCount="indefinite"/></circle>
+<text x="251" y="387" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">GitHub Copilot</text>
+<circle cx="353" cy="379" r="14" fill="url(#ga)"/><circle cx="353" cy="379" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-2s" repeatCount="indefinite"/></circle>
+<text x="353" y="400" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Amazon Bedrock</text>
+<circle cx="368" cy="456" r="14" fill="url(#ga)"/><circle cx="368" cy="456" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-3s" repeatCount="indefinite"/></circle>
+<text x="368" y="477" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">OpenAI</text>
+<circle cx="275" cy="490" r="14" fill="url(#ga)"/><circle cx="275" cy="490" r="5" fill="#3fd0c6"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-4s" repeatCount="indefinite"/></circle>
+<text x="275" y="511" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">n8n</text>
+<circle cx="552" cy="375" r="14" fill="url(#gb)"/><circle cx="552" cy="375" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-0s" repeatCount="indefinite"/></circle>
+<text x="552" y="396" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Grafana</text>
+<circle cx="656" cy="369" r="14" fill="url(#gb)"/><circle cx="656" cy="369" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="4s" begin="-1s" repeatCount="indefinite"/></circle>
+<text x="656" y="390" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Kibana</text>
+<circle cx="696" cy="440" r="14" fill="url(#gb)"/><circle cx="696" cy="440" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="5s" begin="-2s" repeatCount="indefinite"/></circle>
+<text x="696" y="461" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Sentry</text>
+<circle cx="617" cy="491" r="14" fill="url(#gb)"/><circle cx="617" cy="491" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+<text x="617" y="512" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Vantage</text>
+<circle cx="529" cy="451" r="14" fill="url(#gb)"/><circle cx="529" cy="451" r="5" fill="#7aa7ff"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="-4s" repeatCount="indefinite"/></circle>
+<text x="529" y="472" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#e9eff8">Coralogix</text>
 </svg>

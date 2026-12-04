@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Three focus areas: client dashboards, enrichment platform, AI tools">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#3fd0c6"/><stop offset="1" stop-color="#7aa7ff"/></linearGradient></defs>
+<g><rect x="0.5" y="0.5" width="292" height="189" rx="16" fill="#111c2a" stroke="#22324a"/>
+<rect x="0.5" y="0.5" width="292" height="5" rx="2.5" fill="url(#a)"/>
+<g transform="translate(24,30)"><rect width="40" height="40" rx="10" fill="#12302f"/><path transform="translate(8,8)" d="M0 14 h6 v-6 h6 v10 h6 v-14 h6 v8 h6" stroke="#3fd0c6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="24" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef6">Client dashboards</text>
+<text x="24" y="130" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">Custom analytics widgets</text>
+<text x="24" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">for enterprise brands, built to a</text>
+<text x="24" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">shared design system.</text></g>
+<g><rect x="304.5" y="0.5" width="292" height="189" rx="16" fill="#111c2a" stroke="#22324a"/>
+<rect x="304.5" y="0.5" width="292" height="5" rx="2.5" fill="url(#a)"/>
+<g transform="translate(328,30)"><rect width="40" height="40" rx="10" fill="#12302f"/><path transform="translate(8,8)" d="M2 4 h20 v6 h-20 z M2 14 h20 v6 h-20 z" stroke="#3fd0c6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="328" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef6">Enrichment platform</text>
+<text x="328" y="130" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">Ingest, enrich and serve</text>
+<text x="328" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">client data with secure APIs</text>
+<text x="328" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">and semantic search.</text></g>
+<g><rect x="608.5" y="0.5" width="292" height="189" rx="16" fill="#111c2a" stroke="#22324a"/>
+<rect x="608.5" y="0.5" width="292" height="5" rx="2.5" fill="url(#a)"/>
+<g transform="translate(632,30)"><rect width="40" height="40" rx="10" fill="#12302f"/><path transform="translate(8,8)" d="M12 2 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" stroke="#3fd0c6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="632" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef6">AI tools</text>
+<text x="632" y="130" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">Litmus, an n8n report agent</text>
+<text x="632" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">and a portable Claude skill,</text>
+<text x="632" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8fa0b5">built on my own initiative.</text></g>
+</svg>

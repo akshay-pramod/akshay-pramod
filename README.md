@@ -11,6 +11,13 @@ Seven years of taking systems from first design to production, and staying on to
 
 ## What I'm working on
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
+  <img alt="Client dashboards, enrichment platform, AI tools" src="assets/cards-light.svg" width="100%">
+</picture>
+
+Open a section for the detail:
+
 <details open>
 <summary><b>Client dashboards</b> · custom analytics widgets for enterprise brands</summary>
 <br>
@@ -42,13 +49,6 @@ Seven years of taking systems from first design to production, and staying on to
 
 </details>
 
-## How data moves through the platform
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img alt="Data flows from ingest to enrich to index to serve. Failures go to a dead-letter queue with alerts." src="assets/flow-light.svg" width="100%">
-</picture>
-
 ## Tools I work with
 
 <picture>
@@ -65,3 +65,8 @@ Seven years of taking systems from first design to production, and staying on to
 ---
 
 *Open to conversations about AI-powered products, data platforms and cloud engineering.*
+
+<br/>
+<h3 align="left">Fin...</h3>
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzlmMTBlMjBjNjE2MTZiNTA5NzM1NWI4ODIzMWRhYjdlMDI3MDJkZCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/RneIcLEosVuta/giphy.gif" width="50%"/>
