@@ -4,8 +4,12 @@
 </picture>
 
 <p>
-  <a href="https://github.com/akshay-pramod"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-akshay--pramod-0b7a75?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://akshay-pramod.github.io"><img alt="Open the interactive profile" src="https://img.shields.io/badge/Open%20the%20interactive%20profile-3fd0c6?style=for-the-badge&logo=googlechrome&logoColor=04201e&labelColor=0f1826"></a>
 </p>
+
+<a href="https://akshay-pramod.github.io">
+  <img alt="A short tour of the interactive profile: particle network, focus cards and the tools network" src="assets/preview.gif" width="100%">
+</a>
 
 Seven years of taking systems from first design to production, and staying on to make sure they run well.
 
