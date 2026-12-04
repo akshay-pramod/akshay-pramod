@@ -3,22 +3,8 @@
   <img alt="Akshay Pramod, full-stack engineer, cloud and data platforms, AI builder" src="assets/hero-light.svg" width="100%">
 </picture>
 
-<p>
-  <a href="https://akshay-pramod.github.io"><img alt="Open the interactive profile" src="https://img.shields.io/badge/Open%20the%20interactive%20profile-3fd0c6?style=for-the-badge&logo=googlechrome&logoColor=04201e&labelColor=0f1826"></a>
-</p>
-
-<a href="https://akshay-pramod.github.io">
-  <img alt="A short tour of the interactive profile: particle network, focus cards and the tools network" src="assets/preview.gif" width="100%">
-</a>
 
 Seven years of taking systems from first design to production, and staying on to make sure they run well.
-
-## What I'm working on
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
-  <img alt="Client dashboards, enrichment platform, AI tools" src="assets/cards-light.svg" width="100%">
-</picture>
 
 Open a section for the detail:
 
