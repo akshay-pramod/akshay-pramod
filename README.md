@@ -1,42 +1,67 @@
-### Hi there, I am Akshay Pramod 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Akshay Pramod, full-stack engineer, cloud and data platforms, AI builder" src="assets/hero-light.svg" width="100%">
+</picture>
 
-🚀 Full-Stack Engineer | AI-Driven and Cloud based Developer 
+<p>
+  <a href="https://github.com/akshay-pramod"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-akshay--pramod-0b7a75?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
+Seven years of taking systems from first design to production, and staying on to make sure they run well.
 
+## What I'm working on
 
-I’m a full-stack software engineer with 7+ years of experience building scalable, high-performance systems across the entire development lifecycle, from architecture to production.
+<details open>
+<summary><b>Client dashboards</b> · custom analytics widgets for enterprise brands</summary>
+<br>
 
-Today, my focus goes beyond traditional engineering. I actively leverage AI to build smarter systems, faster workflows, and more intelligent user experiences. I work hands-on with tools like GitHub Copilot, Claude, Amazon Bedrock, and OpenAI to augment development, automate processes, and integrate AI capabilities into real-world applications.
+- **Built to a shared design system.** Widgets follow the same component standards as the rest of the product, so they ship cleanly.
+- **Made for each client.** Custom scoring, source and country views, network graphs over time, and KPI widgets that answer a brand's own questions.
+- **Built in layers.** Foundation first, visible changes after, so live dashboards stay stable.
 
+</details>
 
+<details>
+<summary><b>Enrichment platform</b> · ingest, enrich and serve client data, live for a major client</summary>
+<br>
 
-💡 What I bring to the table:
+- **Pipelines.** Client files and documents flow into OpenSearch with a dead-letter queue and error notifications.
+- **Semantic search service.** Observability and a rate limiter on embeddings.
+- **Custom API.** Request validation, authorization, penetration-test fixes and a production release.
+- **Cloud setup.** AWS and Kubernetes configuration as code with Terraform.
 
-• End-to-end full-stack development (Angular, Nx, Node.js, NestJS)
+</details>
 
-• Cloud-native architecture (AWS, GCP)
+<details>
+<summary><b>AI tools</b> · built on my own initiative</summary>
+<br>
 
-• AI-assisted development & LLM integrations
+- **Litmus.** A pre-publish workbench for social posts: fact-checks claims, shows sentiment, rewrites tone and fits each platform.
+- **Report agent.** An n8n agent that generates client reports automatically on a schedule.
+- **Portable Claude skill.** Runs in Claude with no code, using only vetted connectors, and can be shared with anyone.
 
-• Scalable system design with SQL & NoSQL databases
+</details>
 
-• DevOps excellence (Docker, Kubernetes, Terraform, CI/CD pipelines)
+## How data moves through the platform
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img alt="Data flows from ingest to enrich to index to serve. Failures go to a dead-letter queue with alerts." src="assets/flow-light.svg" width="100%">
+</picture>
 
+## Tools I work with
 
-📊 I also ensure systems are observable, reliable, and production-ready using tools like Grafana, Kibana, Sentry, Vantage and Coralogix, because building is only half the job, running it well is what matters.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Full-stack: Angular, Nx, Node.js, NestJS. Cloud and data: AWS, GCP, OpenSearch, Redpanda Connect, SQL, NoSQL. DevOps: Docker, Kubernetes, Terraform, CI/CD. AI: Claude, GitHub Copilot, Amazon Bedrock, OpenAI, n8n. Observability: Grafana, Kibana, Sentry, Vantage, Coralogix." src="assets/stack-light.svg" width="100%">
+</picture>
 
+## How I work
 
+- **Run it well.** Building is half the job. I make systems observable, secure and reliable once real users depend on them.
+- **Own it end to end.** From design through release, including the handovers and the follow-up fixes.
+- **Say it clearly.** I keep teammates and clients informed on what each release changes and when it lands.
 
-🧠 I thrive on solving complex problems, optimizing systems, and continuously learning, especially in the rapidly evolving AI space. Whether it’s designing microservices, building data pipelines, or integrating AI into products, I enjoy pushing the boundaries of what’s possible.
+---
 
-
-
-🤝 I believe great software is built collaboratively, through clear communication, strong ownership, and a shared vision.
-
-
-
-<br/>
-<h3 align="left">Fin...</h3>
-
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzlmMTBlMjBjNjE2MTZiNTA5NzM1NWI4ODIzMWRhYjdlMDI3MDJkZCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/RneIcLEosVuta/giphy.gif" width="50%"/>
+*Open to conversations about AI-powered products, data platforms and cloud engineering.*

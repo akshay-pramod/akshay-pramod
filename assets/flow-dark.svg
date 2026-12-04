@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Data flows from ingest to enrich to index to serve, with failures going to a dead-letter queue">
+<rect width="900" height="250" rx="16" fill="#0a121c" stroke="#22324a"/>
+<text x="48" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fa0b5" letter-spacing="1">HOW DATA MOVES THROUGH THE PLATFORM</text>
+<path id="p" d="M141.0 100 H759.0" stroke="#22324a" stroke-width="2" fill="none"/>
+<g><rect x="48" y="64" width="186" height="72" rx="12" fill="#111c2a" stroke="#22324a"/>
+<text x="64" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fa0b5">01</text>
+<text x="64" y="112" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8eef6">Ingest</text>
+<text x="64" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8fa0b5">client files in</text>
+<animate attributeName="opacity" values="1;1;1" dur="1s"/></g>
+<g><rect x="254" y="64" width="186" height="72" rx="12" fill="#111c2a" stroke="#22324a"/>
+<text x="270" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fa0b5">02</text>
+<text x="270" y="112" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8eef6">Enrich</text>
+<text x="270" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8fa0b5">Redpanda Connect</text>
+<animate attributeName="opacity" values="1;1;1" dur="1s"/></g>
+<g><rect x="460" y="64" width="186" height="72" rx="12" fill="#111c2a" stroke="#22324a"/>
+<text x="476" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fa0b5">03</text>
+<text x="476" y="112" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8eef6">Index</text>
+<text x="476" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8fa0b5">OpenSearch</text>
+<animate attributeName="opacity" values="1;1;1" dur="1s"/></g>
+<g><rect x="666" y="64" width="186" height="72" rx="12" fill="#111c2a" stroke="#22324a"/>
+<text x="682" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fa0b5">04</text>
+<text x="682" y="112" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8eef6">Serve</text>
+<text x="682" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8fa0b5">search + secure API</text>
+<animate attributeName="opacity" values="1;1;1" dur="1s"/></g>
+<path d="M238 100 H250" stroke="#3fd0c6" stroke-width="2"/><path d="M244 94 L250 100 L244 106" stroke="#3fd0c6" stroke-width="2" fill="none"/>
+<path d="M444 100 H456" stroke="#3fd0c6" stroke-width="2"/><path d="M450 94 L456 100 L450 106" stroke="#3fd0c6" stroke-width="2" fill="none"/>
+<path d="M650 100 H662" stroke="#3fd0c6" stroke-width="2"/><path d="M656 94 L662 100 L656 106" stroke="#3fd0c6" stroke-width="2" fill="none"/>
+<circle r="6" fill="#3fd0c6"><animateMotion dur="5s" repeatCount="indefinite" path="M141.0 100 H759.0"/></circle>
+<path d="M347.0 136 V176 H407.0" stroke="#8fa0b5" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="407.0" y="158" width="250" height="36" rx="8" fill="#12302f" stroke="#3fd0c6"/>
+<text x="423.0" y="181" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e8eef6">Failures: dead-letter queue + alerts</text>
+<text x="48" y="226" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8fa0b5">Built in from the start: nothing is lost silently, and the API has validation, authorization and rate limiting.</text>
+</svg>

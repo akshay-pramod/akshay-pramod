@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Akshay Pramod, full-stack engineer, cloud and data platforms, AI builder">
+<rect width="900" height="270" rx="16" fill="#f5f7fa" stroke="#dbe2ec"/>
+<text x="48" y="96" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#0e1b2b" letter-spacing="-1.5">Akshay Pramod</text>
+<text x="50" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0b7a75">Full-stack engineer · Cloud and data platforms · AI builder</text>
+<text x="50" y="180" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#0e1b2b">I build the dashboards clients look at and the data platforms</text>
+<text x="50" y="208" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#0e1b2b">behind them, then use AI to make both faster and smarter.</text>
+<text x="50" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#56657a">7+ years  ·  Sydney  ·  Meltwater</text>
+<rect x="48" y="110" width="0" height="3" rx="1.5" fill="#0b7a75"><animate attributeName="width" from="0" to="180" dur="1.2s" fill="freeze" begin="0.2s"/></rect>
+</svg>
